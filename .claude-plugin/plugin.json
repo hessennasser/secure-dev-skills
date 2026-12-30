@@ -1,0 +1,10 @@
+{
+  "name": "secure-dev",
+  "version": "1.0.0",
+  "description": "Security skills for the whole development cycle, in any stack: profile the stack, design and build against a rule ledger, close known vulnerabilities, attack your own app in a lab, and release with evidence.",
+  "author": { "name": "Hessen Nasser", "url": "https://github.com/hessennasser" },
+  "homepage": "https://hessennasser.github.io/secure-dev-skills/",
+  "repository": "https://github.com/hessennasser/secure-dev-skills",
+  "license": "MIT",
+  "keywords": ["security", "secure-development", "system-design", "vulnerabilities", "code-review"]
+}

@@ -1,0 +1,7 @@
+node_modules/
+.DS_Store
+.env*
+
+# Private results of the skills. They are maps for an attacker.
+ATTACK-PROFILE.md
+audit/

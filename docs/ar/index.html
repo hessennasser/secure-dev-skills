@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; script-src 'self'; img-src data:; base-uri 'none'; form-action 'none'">
+<meta name="referrer" content="no-referrer">
+<title>secure-dev-skills: مهارات أمان لمساعدي البرمجة بالذكاء الاصطناعي</title>
+<meta name="description" content="خمس مهارات مفتوحة المصدر تساعد مساعد البرمجة على تصميم البرامج وبنائها ومهاجمتها في معمل وإطلاقها وفق 70 قاعدة أمان، مع أي تقنية.">
+<meta property="og:title" content="secure-dev-skills: مهارات أمان لمساعدي البرمجة بالذكاء الاصطناعي">
+<meta property="og:description" content="خمس مهارات مفتوحة المصدر تساعد مساعد البرمجة على تصميم البرامج وبنائها ومهاجمتها في معمل وإطلاقها وفق 70 قاعدة أمان، مع أي تقنية.">
+<meta property="og:url" content="https://hessennasser.github.io/secure-dev-skills/ar/">
+<link rel="canonical" href="https://hessennasser.github.io/secure-dev-skills/ar/">
+<link rel="alternate" hreflang="en" href="https://hessennasser.github.io/secure-dev-skills/">
+<link rel="alternate" hreflang="ar" href="https://hessennasser.github.io/secure-dev-skills/ar/">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='4' fill='%23eef5ee'/%3E%3Cpath d='M9 0v32' stroke='%23b3202c' stroke-width='2'/%3E%3Cpath d='M14 17l4 5 8-12' fill='none' stroke='%2310261f' stroke-width='3.5'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Aref+Ruqaa:wght@700&family=Besley:wght@700&family=IBM+Plex+Mono:wght@400;600&family=IBM+Plex+Sans+Arabic:wght@400;600&display=swap">
+<link rel="stylesheet" href="../style.css">
+<script src="../page.js" defer></script>
+</head>
+<body>
+<div class="book">
+<header class="top"><strong>secure-dev-skills</strong><a href="#install">التثبيت</a><a href="https://github.com/hessennasser/secure-dev-skills">GitHub</a><a href="../" lang="en">English</a></header>
+<main>
+<div class="hero"><h1>هاجم تطبيقك بنفسك قبل أن يهاجمه غيرك</h1><p>خمس مهارات لمساعدي البرمجة بالذكاء الاصطناعي. تتعرف على تقنيات مشروعك، وتبني وفق قواعد أمان مكتوبة، وتبحث عن الثغرات المنشورة، وتهاجم نسخة من تطبيقك في معمل، وتحفظ كل إصلاح في اختبار دائم.</p></div>
+<div class="ledger" data-rules="off">
+<div class="ledger-head"><p>ستة طلبات على متجر واحد</p><div class="switch" role="group" aria-label="ستة طلبات على متجر واحد"><button type="button" value="off" aria-pressed="true">بدون القواعد</button><button type="button" value="on" aria-pressed="false">مع القواعد</button></div></div>
+<div aria-live="polite">
+<div class="entry"><span class="id">A2</span><span>العميل ب يفتح طلب العميل أ</span><span class="answer"><span class="open">يظهر له الاسم والعنوان</span><span class="held">الرد: الطلب غير موجود</span></span><span class="state"><span class="open">مفتوحة</span><span class="held">محمية</span></span></div>
+<div class="entry"><span class="id">A6</span><span>تعديل للملف الشخصي أضيف إليه «الدور: مدير»</span><span class="answer"><span class="open">أصبح مديرًا</span><span class="held">مرفوض: حقل غير معروف</span></span><span class="state"><span class="open">مفتوحة</span><span class="held">محمية</span></span></div>
+<div class="entry"><span class="id">M2</span><span>20 شخصًا يستخدمون في اللحظة نفسها كودًا مسموحًا به 5 مرات</span><span class="answer"><span class="open">20 خصمًا</span><span class="held">5 خصومات فقط</span></span><span class="state"><span class="open">مفتوحة</span><span class="held">محمية</span></span></div>
+<div class="entry"><span class="id">M3</span><span>فتح صفحة نجاح الدفع بدون دفع</span><span class="answer"><span class="open">الطلب مسجل كمدفوع</span><span class="held">الطلب ينتظر تأكيد شركة الدفع</span></span><span class="state"><span class="open">مفتوحة</span><span class="held">محمية</span></span></div>
+<div class="entry"><span class="id">I2</span><span>عضو أزيل من الفريق يستخدم مفتاحًا قديمًا</span><span class="answer"><span class="open">ما زال يدخل</span><span class="held">مرفوض: توقف المفتاح مع الحساب</span></span><span class="state"><span class="open">مفتوحة</span><span class="held">محمية</span></span></div>
+<div class="entry"><span class="id">T2</span><span>تعطلت خدمة تحديد عدد المحاولات</span><span class="answer"><span class="open">تخمين كلمات المرور بلا حد</span><span class="held">الدخول متوقف حتى تعود الخدمة</span></span><span class="state"><span class="open">مفتوحة</span><span class="held">محمية</span></span></div>
+</div>
+</div>
+<section><h2>مهارة لكل مرحلة من العمل</h2><p>اطلب بكلماتك العادية، والمساعد يختار المهارة. كل مهارة تترك ملفًا تقرؤه المهارة التالية.</p>
+<ol class="stages">
+<li><b>التعرف</b><span><q>هذا المشروع مبني بماذا؟</q><br><code>stack-profile</code></span><span>التقنيات الفعلية بإصداراتها الدقيقة، وكيف تطبق كل قاعدة فيها، مع روابط التوثيق الرسمي.</span></li>
+<li><b>التصميم</b><span><q>ابدأ مشروع حجز عيادات</q><br><code>secure-build</code></span><span>تصميم للنظام توافق عليه قبل كتابة الكود: المستخدمون والبيانات والحدود، وماذا يحدث إذا تكررت خطوة أو توقفت في منتصفها.</span></li>
+<li><b>البناء</b><span><q>أضف الدفع بالبطاقة</q><br><code>secure-build</code></span><span>اختبار الهجوم أولًا: يفشل، ثم يكتب الكود، ثم ينجح. وسجل يوضح القواعد المحمية والمفتوحة.</span></li>
+<li><b>الفحص</b><span><q>هل عندنا ثغرات معروفة؟</q><br><code>known-vulns</code></span><span>مقارنة إصدارات الحزم لديك بالسجلات العامة، مرتبة بما يهاجم الآن، مع الإصدار الذي يصلح كل ثغرة.</span></li>
+<li><b>الهجوم</b><span><q>هاجم جزء الدفع</q><br><code>attack-my-app</code></span><span>إثبات كل ثغرة على نسخة بحسابات وهمية، وإصلاح سببها، والبحث عن مثيلاتها، وحفظ الإثبات في اختبار.</span></li>
+<li><b>الإطلاق</b><span><q>هل هذا الإصدار جاهز؟</q><br><code>secure-release</code></span><span>جاهز، أو غير جاهز مع السبب، بأدلة من اليوم نفسه. ثم المتابعة والتحديثات وخطة للطوارئ.</span></li>
+</ol></section>
+<section><h2>يدرس تقنيات مشروعك ولا يفترضها</h2><p>القواعد واحدة في كل اللغات، لكن الإعداد الذي يطبقها يختلف، ويتغير بين الإصدارات. لذلك يقرأ المساعد ملفات مشروعك، ثم يرجع إلى التوثيق الرسمي لتلك الإصدارات.</p>
+<div class="two"><div><h3>ما الذي يبحث عن إجابته</h3><ul><li>هل المسار الجديد مفتوح أم مغلق افتراضيًا؟</li><li>ماذا يحدث للاستعلام إذا غاب صاحب البيانات؟</li><li>هل يستطيع الطلب تغيير حقل لم يسمح به أحد؟</li><li>ما الحدود التي تبقى بلا سقف حتى تضبطها؟</li><li>هل ما زال هذا الإصدار مدعومًا؟</li></ul></div><div><h3>أين يبحث عن الثغرات المعروفة</h3><ul><li>قاعدة OSV، ومعها قاعدة GitHub وقواعد لغات البرمجة</li><li>قائمة CISA للثغرات التي تستغل الآن</li><li>مؤشر EPSS لاحتمال الهجوم خلال 30 يومًا</li><li>ملفات npm وYarn وpnpm وComposer وPython وGo وRust وRuby و<bdi>.NET</bdi> وDart وGradle وElixir</li><li>صفحات الأمان الرسمية للخوادم وقواعد البيانات</li></ul></div></div></section>
+<section><h2>70 قاعدة، ولكل قاعدة هجومها وطريقة فحصها</h2><p>قائمة واحدة للبناء وللهجوم. والقاعدة التي ليس لها اختبار تعد مفتوحة مهما بدا الكود سليمًا.</p>
+<ul class="groups"><li><code>A</code>الوصول<span>8</span></li><li><code>I</code>الهوية والجلسات<span>8</span></li><li><code>N</code>المدخلات<span>3</span></li><li><code>M</code>المال والحدود<span>6</span></li><li><code>R</code>الموارد<span>6</span></li><li><code>U</code>الملفات المرفوعة<span>5</span></li><li><code>O</code>الطلبات الخارجة<span>2</span></li><li><code>T</code>الثقة في المتصفح والتطبيق<span>5</span></li><li><code>S</code>الأسرار والإعدادات<span>4</span></li><li><code>B</code>المتصفح<span>5</span></li><li><code>P</code>بيئة التشغيل<span>6</span></li><li><code>D</code>البيانات والخصوصية<span>5</span></li><li><code>L</code>مزايا الذكاء الاصطناعي<span>2</span></li><li><code>G</code>البرمجة بالذكاء الاصطناعي<span>5</span></li></ul>
+<p><a href="https://github.com/hessennasser/secure-dev-skills/blob/main/skills/secure-build/SECURITY-RULES.md">اقرأ القواعد (بالإنجليزية)</a></p></section>
+<section><h2>ما الذي اختبر</h2><p>تجربتان في ديسمبر 2026 على عينات صغيرة. تظهران أن الطريقة تعمل، ولا تثبتان أنها تجد كل شيء.</p>
+<div class="two"><div><h3>متجر بلغة Python زرعت فيه ثغرات</h3><p>زرعت 11 ثغرة ولم أخبر المساعد بها. وجدها كلها ومعها 15 ملاحظة أخرى. أغلق 22 من أصل 26، واثنتين جزئيًا، وترك اثنتين لقرار صاحب المشروع. اختباراته الـ29 تنجح على الكود المصلح، ويفشل 25 منها على الكود الأصلي.</p></div><div><h3>البحث عن الثغرات المنشورة</h3><p>على مشروعين حقيقيين بلغة Node.js فيهما 449 و858 حزمة أعطى نفس نتائج <code>npm audit</code>. أما قراءة ملفات اللغات الأخرى فمختبرة على ملفات تجريبية.</p></div></div></section>
+<section><h2>للدفاع فقط، وهذه حدوده</h2><p>البحث عن الثغرات جزء من إغلاقها، والمهارات مكتوبة لتبقى في هذا الجانب.</p>
+<div class="two"><div><h3>الحدود</h3><ul><li>يهاجم نسخة من كود تملكه أو كلفت بالعمل عليه</li><li>الموقع الحي للنظر فقط، إلا إذا وافقت على اختبار محدد</li><li>الإثبات يتوقف عند سجل وهمي واحد</li><li>لا أدوات اختراق جاهزة، ولا إخفاء، ولا جمع كلمات مرور</li><li>الأسرار يذكر مكانها ولا تطبع</li></ul></div><div><h3>ما يجب أن تعرفه</h3><ul><li>هذه تعليمات للمساعد وليست قفلًا، والصلاحيات تضبط في أدواتك</li><li>لا توجد مهارة تضمن أن التطبيق لن يخترق</li><li>نتيجة الفحص النظيفة تخص الثغرات المنشورة، لا الكود الذي كتبته</li><li>الأموال والبيانات الصحية والأنظمة الكبيرة تحتاج إلى مختبر محترف أيضًا</li></ul></div></div></section>
+<section class="install" id="install"><h2>التثبيت</h2>
+<h3>Claude Code</h3><div class="command"><pre tabindex="0">/plugin marketplace add hessennasser/secure-dev-skills</pre><button type="button" data-done="تم النسخ" data-failed="تم التحديد">نسخ</button></div><div class="command"><pre tabindex="0">/plugin install secure-dev@secure-dev-skills</pre><button type="button" data-done="تم النسخ" data-failed="تم التحديد">نسخ</button></div>
+<h3>مساعدون آخرون يقرؤون ملفات SKILL.md</h3><div class="command"><pre tabindex="0">npx skills add hessennasser/secure-dev-skills</pre><button type="button" data-done="تم النسخ" data-failed="تم التحديد">نسخ</button></div>
+<p>ثبت المهارات الخمس معًا لأن كل واحدة تقرأ ملفات الأخرى. الأدوات تحتاج إلى Node.js إصدار 20 أو أحدث. ثم اطلب: «تعرف على تقنيات هذا المشروع، ثم افحصه بحثًا عن الثغرات المعروفة».</p></section>
+</main>
+<footer><a href="https://github.com/hessennasser/secure-dev-skills">المصدر على GitHub</a><a href="https://github.com/hessennasser/secure-dev-skills/security/policy">أبلغ عن مشكلة أمنية</a><span>رخصة MIT. Hessen Nasser، 2026.</span></footer>
+</div>
+</body>
+</html>

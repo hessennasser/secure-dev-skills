@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; script-src 'self'; img-src data:; base-uri 'none'; form-action 'none'">
+<meta name="referrer" content="no-referrer">
+<title>secure-dev-skills: security skills for AI coding agents</title>
+<meta name="description" content="Five open skills that help an AI coding agent design, build, attack in a lab and release software against 70 security rules, in any stack.">
+<meta property="og:title" content="secure-dev-skills: security skills for AI coding agents">
+<meta property="og:description" content="Five open skills that help an AI coding agent design, build, attack in a lab and release software against 70 security rules, in any stack.">
+<meta property="og:url" content="https://hessennasser.github.io/secure-dev-skills/">
+<link rel="canonical" href="https://hessennasser.github.io/secure-dev-skills/">
+<link rel="alternate" hreflang="en" href="https://hessennasser.github.io/secure-dev-skills/">
+<link rel="alternate" hreflang="ar" href="https://hessennasser.github.io/secure-dev-skills/ar/">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='4' fill='%23eef5ee'/%3E%3Cpath d='M9 0v32' stroke='%23b3202c' stroke-width='2'/%3E%3Cpath d='M14 17l4 5 8-12' fill='none' stroke='%2310261f' stroke-width='3.5'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Aref+Ruqaa:wght@700&family=Besley:wght@700&family=IBM+Plex+Mono:wght@400;600&family=IBM+Plex+Sans+Arabic:wght@400;600&display=swap">
+<link rel="stylesheet" href="style.css">
+<script src="page.js" defer></script>
+</head>
+<body>
+<div class="book">
+<header class="top"><strong>secure-dev-skills</strong><a href="#install">Install</a><a href="https://github.com/hessennasser/secure-dev-skills">GitHub</a><a href="ar/" lang="ar">العربية</a></header>
+<main>
+<div class="hero"><h1>Attack your own app before someone else does.</h1><p>Five skills for AI coding agents. They learn your stack, build against a written list of security rules, look for published vulnerabilities, attack a copy of your app in a lab, and keep every fix as a test.</p></div>
+<div class="ledger" data-rules="off">
+<div class="ledger-head"><p>The same six requests to a shop</p><div class="switch" role="group" aria-label="The same six requests to a shop"><button type="button" value="off" aria-pressed="true">Without the rules</button><button type="button" value="on" aria-pressed="false">With the rules</button></div></div>
+<div aria-live="polite">
+<div class="entry"><span class="id">A2</span><span>Customer B opens the order of customer A</span><span class="answer"><span class="open">200, name and address shown</span><span class="held">404, like an order that does not exist</span></span><span class="state"><span class="open">Open</span><span class="held">Held</span></span></div>
+<div class="entry"><span class="id">A6</span><span>A profile update that also says “role: admin”</span><span class="answer"><span class="open">200, now an admin</span><span class="held">400, unknown field</span></span><span class="state"><span class="open">Open</span><span class="held">Held</span></span></div>
+<div class="entry"><span class="id">M2</span><span>20 people use a 5-use code at the same moment</span><span class="answer"><span class="open">20 discounts given</span><span class="held">5 discounts given</span></span><span class="state"><span class="open">Open</span><span class="held">Held</span></span></div>
+<div class="entry"><span class="id">M3</span><span>The success page is opened without paying</span><span class="answer"><span class="open">Order marked as paid</span><span class="held">Order waits for the provider</span></span><span class="state"><span class="open">Open</span><span class="held">Held</span></span></div>
+<div class="entry"><span class="id">I2</span><span>A removed team member uses an old key</span><span class="answer"><span class="open">200, still inside</span><span class="held">401, stopped with the account</span></span><span class="state"><span class="open">Open</span><span class="held">Held</span></span></div>
+<div class="entry"><span class="id">T2</span><span>The rate limiter is down</span><span class="answer"><span class="open">Unlimited password guesses</span><span class="held">Login refuses until it is back</span></span><span class="state"><span class="open">Open</span><span class="held">Held</span></span></div>
+</div>
+</div>
+<section><h2>One skill for each stage of the work</h2><p>Ask in your own words. The agent picks the skill, and each one leaves a file that the next one reads.</p>
+<ol class="stages">
+<li><b>Learn</b><span><q>What is this project built with?</q><br><code>stack-profile</code></span><span>The real stack at its exact versions, and how each rule is enforced in it, with links to official documentation.</span></li>
+<li><b>Design</b><span><q>Start a clinic booking project</q><br><code>secure-build</code></span><span>A system design you approve before any code: actors, data, boundaries, and what happens when a step runs twice or stops halfway.</span></li>
+<li><b>Build</b><span><q>Add card payments</q><br><code>secure-build</code></span><span>The abuse test first. It fails, the code is written, it passes. A ledger shows which rules are held and which are open.</span></li>
+<li><b>Check</b><span><q>Do we have known vulnerabilities?</q><br><code>known-vulns</code></span><span>Your exact package versions against public records, sorted by what is under attack now, with the version that fixes each.</span></li>
+<li><b>Attack</b><span><q>Attack the payment part</q><br><code>attack-my-app</code></span><span>Each hole proven on a copy with made-up accounts, fixed at the cause, looked for elsewhere, and kept as a test.</span></li>
+<li><b>Release</b><span><q>Is this version ready?</q><br><code>secure-release</code></span><span>Ready, or not ready and why, with evidence from today. Then watching, updates, and a plan for a bad day.</span></li>
+</ol></section>
+<section><h2>It studies your stack instead of assuming one</h2><p>The rules are the same in every language. The setting that enforces them is not, and it changes between versions. So the agent reads your lock files, then asks the official documentation of those versions.</p>
+<div class="two"><div><h3>What it finds out</h3><ul><li>Is a new route open or closed by default?</li><li>What happens to a query when the owner is missing?</li><li>Can a request set a field that nobody listed?</li><li>Which limits are unlimited until you set them?</li><li>Is this version still supported?</li></ul></div><div><h3>Where it looks for known holes</h3><ul><li>OSV, with the GitHub Advisory Database and the language databases</li><li>The CISA list of vulnerabilities under attack</li><li>EPSS, the chance of an attack in the next 30 days</li><li>Lock files of npm, Yarn, pnpm, Composer, Python, Go, Rust, Ruby, .NET, Dart, Gradle and Elixir</li><li>Vendor security pages for servers, databases and images</li></ul></div></div></section>
+<section><h2>70 rules, each with its attack and its check</h2><p>One list for building and for attacking. A rule without a test counts as open, whatever the code looks like.</p>
+<ul class="groups"><li><code>A</code>Access<span>8</span></li><li><code>I</code>Identity and sessions<span>8</span></li><li><code>N</code>Input<span>3</span></li><li><code>M</code>Money and limits<span>6</span></li><li><code>R</code>Resources<span>6</span></li><li><code>U</code>Uploaded files<span>5</span></li><li><code>O</code>Outbound requests<span>2</span></li><li><code>T</code>Trust in the client<span>5</span></li><li><code>S</code>Secrets and config<span>4</span></li><li><code>B</code>Browser<span>5</span></li><li><code>P</code>Production<span>6</span></li><li><code>D</code>Data and privacy<span>5</span></li><li><code>L</code>LLM features<span>2</span></li><li><code>G</code>Building with AI<span>5</span></li></ul>
+<p><a href="https://github.com/hessennasser/secure-dev-skills/blob/main/skills/secure-build/SECURITY-RULES.md">Read the rules</a></p></section>
+<section><h2>What was tested</h2><p>Two trials in December 2026, on small samples. They show that the method works. They do not prove that it finds everything.</p>
+<div class="two"><div><h3>A Python shop with planted holes</h3><p>I planted 11 holes and did not tell the agent. It found all 11 and 15 more points. It closed 22 of the 26, two in part, and left two for the owner to decide. Its 29 tests pass on the fixed code, and 25 of them fail on the original.</p></div><div><h3>The vulnerability lookup</h3><p>On two real Node.js projects with 449 and 858 packages it gave the same advisories as <code>npm audit</code>. The readers for other languages are tested with sample lock files.</p></div></div></section>
+<section><h2>Defence only, and what it cannot do</h2><p>Finding holes is part of closing them. The skills are written to stay on that side.</p>
+<div class="two"><div><h3>The limits</h3><ul><li>It attacks a copy of code you own or are hired to work on</li><li>Live sites get read-only looks, unless you agree to one exact test</li><li>A proof stops at one made-up record</li><li>No exploit code, no hiding, no password collection</li><li>Secrets are named by place and never printed</li></ul></div><div><h3>What to know first</h3><ul><li>These are instructions for an agent, not a lock. Permissions still belong in your tools</li><li>No skill can promise that an app will not be broken into</li><li>A clean lookup covers published vulnerabilities, not your own code</li><li>Money, health data and large systems still need a professional test</li></ul></div></div></section>
+<section class="install" id="install"><h2>Install</h2>
+<h3>Claude Code</h3><div class="command"><pre tabindex="0">/plugin marketplace add hessennasser/secure-dev-skills</pre><button type="button" data-done="Copied" data-failed="Selected">Copy</button></div><div class="command"><pre tabindex="0">/plugin install secure-dev@secure-dev-skills</pre><button type="button" data-done="Copied" data-failed="Selected">Copy</button></div>
+<h3>Other agents that read SKILL.md files</h3><div class="command"><pre tabindex="0">npx skills add hessennasser/secure-dev-skills</pre><button type="button" data-done="Copied" data-failed="Selected">Copy</button></div>
+<p>Install all five, because they read each other’s files. The scripts need Node.js 20 or newer. Then ask: “Profile this project’s stack, then check it for known vulnerabilities.”</p></section>
+</main>
+<footer><a href="https://github.com/hessennasser/secure-dev-skills">Source on GitHub</a><a href="https://github.com/hessennasser/secure-dev-skills/security/policy">Report a security problem</a><span>MIT licence. Hessen Nasser, 2026.</span></footer>
+</div>
+</body>
+</html>

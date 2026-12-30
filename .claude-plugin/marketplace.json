@@ -1,0 +1,14 @@
+{
+  "name": "secure-dev-skills",
+  "description": "Defensive security skills for building software with an AI agent.",
+  "owner": { "name": "Hessen Nasser" },
+  "plugins": [
+    {
+      "name": "secure-dev",
+      "source": "./",
+      "description": "Five skills: stack-profile, secure-build, known-vulns, attack-my-app, secure-release.",
+      "category": "security",
+      "homepage": "https://hessennasser.github.io/secure-dev-skills/"
+    }
+  ]
+}
